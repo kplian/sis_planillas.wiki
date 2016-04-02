@@ -1,0 +1,1 @@
+[Introduccion](https://github.com/kplian/sis_planillas/wiki/Sistema-de-Planillas-Kerp#introduccion)
