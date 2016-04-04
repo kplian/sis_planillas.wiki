@@ -3,4 +3,4 @@ Una vez dentro del sistema (--link manual acceder al sistema--), se debe ingresa
 ![Tipo Planilla KERP](https://github.com/kplian/sis_planillas/blob/master/docs/menu_tipo_planilla.png)
 
 
-[![Instalacion Framewor PXP](https://img.youtube.com/vi/fIQbMXl5Jdg/0.jpg)](https://www.youtube.com/watch?v=fIQbMXl5Jdg)
+<iframe  title="YouTube video player" width="480" height="390" src="http://www.youtube.com/watch?v=fIQbMXl5Jdg?autoplay=1" frameborder="0" allowfullscreen></iframe>
