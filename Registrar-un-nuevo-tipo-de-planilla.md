@@ -10,6 +10,6 @@ Las principales opciones que tenemos en esta interfaz del sistema son las siguie
 
 1. Registrar un nuevo tipo de planilla
 2. Editar un tipo de planilla ya existente
-3. Administracion de columnas de una planilla seleccionada
-4. Administracion de obligaciones de una planilla seleccionada
-5. Administracion de reportes de una planilla seleccionada
+3. [Administracion de tipos de columnas de una planilla seleccionada](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Columna)
+4. [Administracion de tipos de obligaciones de una planilla seleccionada](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Obligacion)
+5. [Administracion de tipos de reportes de una planilla seleccionada](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Reporte)
