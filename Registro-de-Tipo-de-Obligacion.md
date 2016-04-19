@@ -23,7 +23,7 @@ Una vez definida la obligacion se debe definir las columnas que intervendran en 
 ![Formulario tipo obligacion columna](https://github.com/kplian/sis_planillas/blob/master/docs/FormTipoObligacionColumna.png)
 
 1. Seleccionar columna
-2. Si la columna es contable o presupuestaria
-3. Si la columna es de pago
+2. Si la columna es contable o presupuestaria (Minimamente una columna)
+3. Si la columna es de pago (Minimamente una columna)
 4. Si el pago presupuestario se realizara por resta
 
