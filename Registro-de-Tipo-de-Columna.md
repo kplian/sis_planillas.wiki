@@ -10,7 +10,6 @@ Las columnas **basicas** son aquellas que se definene en codigo fuente, especifi
 
 Las columnas de tipo **formula** son aquellas que se calculan a traves del valor de otras columnas mediante una formula que se registra en el sistema. Un ejemplo de una columna de tipo formula puede ser el la afp vivienda, la cual se calcula con la siguiente formula : **{COTIZABLE}*0.02**
 
-8. Que pasa con el valor de la columna en caso de que el empleado tenga un finiquito para el mes* 
 Las columnas variables son aquellas registradas por el usuario. Un ejemplo de columna variable puede ser multas y atrasos registradas por el usuario.
 
 Un aspecto importante a tomar en cuenta al momento de registrar columnas es el orden de las mismas. Ya que el orden en el que se iran ejecutando las columnas esta definido por el campo **orden**
