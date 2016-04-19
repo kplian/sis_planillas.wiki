@@ -34,9 +34,7 @@ Al crear o editar un tipo de columna se debe llenar el siguiente formulario:
 4. Si la columna se calculara
 5. Si la columna solo se ejecutara en recalculo es decir en la segunda corrida de la planilla. Siempre y cuando el campo "Recalcular desde" no sea nulo
 6. Aqui va la formula en caso de que la columna sea de tipo formula. Se puede poner como variables otras columnas de la misma planilla o parametros basicos del sistema de planillas. Las variables deben ir entre llaves como en el siguiente ejemplo : **{SUELDOBA}/({HORNORM}/8)*{DIAHAB}**
-7. Si la columna ejecuta presupuesto, paga presupuesto o tiene algun tipo de movimiento contable. Las opciones son:
-
-⋅⋅* si (Ejecuta presupuestos)
+7. Si la columna ejecuta presupuesto, paga presupuesto o tiene algun tipo de movimiento contable. Las opciones son:⋅⋅* si (Ejecuta presupuestos)
 ⋅⋅* si_pago (No ejecuta presupuesto pero permite asociar esta columna al registrar las obligaciones)
 ⋅⋅* si_contable (No ejecuta presupuesto pero sera parte del comprobante contable en al parte de los debitos)
 ⋅⋅* no (No ejecuta presupuestos, no aparece en los comprobantes contables que se generaran y no se realiza ningun pago con esta columna)
