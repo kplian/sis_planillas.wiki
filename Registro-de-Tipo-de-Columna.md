@@ -35,9 +35,10 @@ Al crear o editar un tipo de columna se debe llenar el siguiente formulario:
 5. Si la columna solo se ejecutara en recalculo es decir en la segunda corrida de la planilla. Siempre y cuando el campo "Recalcular desde" no sea nulo
 6. Aqui va la formula en caso de que la columna sea de tipo formula. Se puede poner como variables otras columnas de la misma planilla o parametros basicos del sistema de planillas. Las variables deben ir entre llaves como en el siguiente ejemplo : **{SUELDOBA}/({HORNORM}/8)*{DIAHAB}**
 7. Si la columna ejecuta presupuesto, paga presupuesto o tiene algun tipo de movimiento contable. Las opciones son:
+
 ⋅⋅* si (Ejecuta presupuestos)
 ⋅⋅* si_pago (No ejecuta presupuesto pero permite asociar esta columna al registrar las obligaciones)
-..* si_contable (No ejecuta presupuesto pero sera parte del comprobante contable en al parte de los debitos)
+⋅⋅* si_contable (No ejecuta presupuesto pero sera parte del comprobante contable en al parte de los debitos)
 ⋅⋅* no (No ejecuta presupuestos, no aparece en los comprobantes contables que se generaran y no se realiza ningun pago con esta columna)
 8. Que pasa con el valor de la columna en caso de que el empleado tenga un finiquito para el mes
 9. Que tipo descuento bono es esta columna (Si es que es algun tipo de descuento o bono). En caso de que la columna sea de tipo formula o basica se obtendra el monto a partir de estas definiciones; en caso de no ser asi se obtendra el valor de la interfaz de descuento-bono. Las opciones para este dato son:
