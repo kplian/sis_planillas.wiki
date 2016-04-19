@@ -4,3 +4,4 @@
 > > > [Registrar Tipo de Columna](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Columna)
 > > > [Registrar Tipo de Obligacion](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Obligacion)
 > > > [Registrar Tipo de Reporte](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Reporte)
+> [Registrar Parametro valor](https://github.com/kplian/sis_planillas/wiki/Parametro-Valor)
