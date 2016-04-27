@@ -2,7 +2,7 @@ Para poder Generar un reporte de alguna planilla seleccionada, presionamos el ic
 
 imagen 1
 
-Consta de dos partes, la primera de _**Diseño de reportes para la planilla**_ en el cual definiremos las características físicas como de las columnas básicas y la parte de _**Reporte Columna**_, define las características físicas que tendrán las columnas a generar.
+Consta de dos partes, la primera de _**Diseño de reportes para la planilla**_ en el cual definiremos las características físicas del reporte y las columnas de datos del personal y la parte de _**Reporte Columna**_, define las columnas a generar y las características físicas que tendrá cada una.
 En el área de _**Diseño de Reportes para la Planilla**_ observamos un menú superior en el cual tenemos varias opciones, Al presionar **Nuevo** se generara el siguiente formulario.
 
 imagen 2...
