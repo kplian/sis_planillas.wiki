@@ -1,4 +1,5 @@
 Para poder Generar un reporte de alguna planilla seleccionada, presionamos el icono **Reportes**. Generara la siguiente ventana.
+
 imagen 1
 
 Consta de dos partes, la primera de _**Diseño de reportes para la planilla**_ en el cual definiremos las características físicas como de las columnas básicas y la parte de _**Reporte Columna**_, define las características físicas que tendrán las columnas a generar.
