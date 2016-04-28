@@ -52,6 +52,7 @@ Procedemos a ingresar a la pestaña **Tipo Documento** de la parte superior dere
 ![flujo de trabajo tipo de documento nuevo](https://github.com/kplian/sis_planillas/blob/master/docs/Flujo%20de%20Trabajo%20Pesta%C3%B1a%20Tipo%20Documento%20frm%20Nuevo.png)
 
 En este formulario se comienza a llenar con la siguiente información
+
 1. Se asigna un código al documento que se creara.
 2. El nombre al que hace referencia el código, es decir nombre del documento que se pedirá para planilla.
 3. Se redacta una pequeña descripción sobre el contenido que corresponde al documento.
@@ -63,11 +64,11 @@ En este formulario se comienza a llenar con la siguiente información
 
 Posterior al registro correcto presionamos **Guardar**y procedemos a registrar la ventana inferior derecha.Para esto presionamos sobre el registro del documento que realizamos recientemente y en la ventana inferior **Estados por Momento** presionamos **Nuevo**, en esta parte se definirá cuando debe ser creado o solicitado el documento para concluir con la creación de la planilla.
 
-![Flujo de Trabajo Pestaña Estados por Momento frm Nuevo](https://github.com/kplian/sis_planillas/blob/master/docs/Flujo%20de%20Trabajo%20Pesta%C3%B1a%20Estados%20por%20Momento%20frm%20Nuevo.png)
+![Flujo de Trabajo Pestaña Estados por Momento frm Nuevo.png](https://github.com/kplian/sis_planillas/blob/master/docs/Flujo%20de%20Trabajo%20Pesta%C3%B1a%20Estados%20por%20Momento%20frm%20Nuevo.png)
 
 En el siguiente formulario se completara los siguientes campos
-1. Se define la accion qyue se realizara en el mo puede ser 
----------------
+
+1. Se define la acción que se realizara en el momento puede ser..............
 2. Marca la planilla en la que se esta registrando el estado por momento.
 3. Se elige en que estado se solicitara el documento registrado en tipo de documento.
 4. 
