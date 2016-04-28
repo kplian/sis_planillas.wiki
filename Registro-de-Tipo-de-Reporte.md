@@ -13,12 +13,14 @@ Donde se pueden visualizar los siguientes campos
  2. 
  3. Definimos el tipo de tamaño de la hoja junto con la posición que se debe generar el reporte.    
  4. Seleccionar si se numerara cada una de las filas del reporte o no.
- Ahora procedemos a definir que datos del personal serán vistos o no.
+ 
+Ahora procedemos a definir que datos del personal serán vistos o no.
  5. Determinar si sera visible el nombre del empleado que aparecerá en planillas o no.
  6. Se decide si se podrá ver el código del empleado o no.
  7. Elegimos si veremos o no el documento de identidad.
  8. Se concluye los datos del personal definiendo si se mostrara el código del cargo del personal o no. 
- Definiendo los parámetros del listado registramos los siguientes campos
+
+Definiendo los parámetros del listado registramos los siguientes campos
  9. Se define si se agrupara por gerencia o por gerencia_presupuesto.
  10. Determinar si los campos serán ordenados pro nombre, documento de identidad,código de cargo o código de empleado.
  11. Elegimos si sera de tipo planilla, boleta o archivo de texto
