@@ -74,4 +74,4 @@ En el siguiente formulario se completara los siguientes campos
 4. 
 5. En caso de ser necesario se llama a alguna función.
 
-Presionamos Guardar para finalizar el registro y se tiene ya definido el momento y el tipo de documento que solicitara la planilla para generar el reporte.
+Presionamos **Guardar** para finalizar el registro, se tiene ya definido el momento y el tipo de documento que solicitara la planilla para generar el reporte.
