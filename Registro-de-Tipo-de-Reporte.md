@@ -14,7 +14,7 @@ Donde se pueden visualizar los siguientes campos
  3. Definimos el tipo de tamaño de la hoja junto con la posición que se debe generar el reporte.    
  4. Seleccionar si se numerara cada una de las filas del reporte o no.
 
-.. * Ahora procedemos a definir que datos del personal serán vistos o no.
+..* Ahora procedemos a definir que datos del personal serán vistos o no.
 
  5. Determinar si sera visible el nombre del empleado que aparecerá en planillas o no.
  6. Se decide si se podrá ver el código del empleado o no.
