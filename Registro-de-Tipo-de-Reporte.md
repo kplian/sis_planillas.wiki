@@ -15,6 +15,7 @@ Donde se pueden visualizar los siguientes campos
  4. Seleccionar si se numerara cada una de las filas del reporte o no.
 
 * _Ahora procedemos a definir que datos del personal serán vistos o no._
+
  5. Determinar si sera visible el nombre del empleado que aparecerá en planillas o no.
  6. Se decide si se podrá ver el código del empleado o no.
  7. Elegimos si veremos o no el documento de identidad.
