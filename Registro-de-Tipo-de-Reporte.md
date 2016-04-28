@@ -1,11 +1,13 @@
 Para poder Generar un reporte de alguna planilla seleccionada, presionamos el icono **Reportes**. Generara la siguiente ventana.
 
 imagen 1
+![Registro de tipo de reporte](https://github.com/kplian/sis_planillas/blob/master/docs/Registro%20de%20tipo%20de%20Reporte.png)
 
 Consta de dos partes, la primera de _**Diseño de reportes para la planilla**_ en el cual definiremos las características físicas del reporte y las columnas de datos del personal y la parte de _**Reporte Columna**_, define las columnas a generar y las características físicas que tendrá cada una.
 En el área de _**Diseño de Reportes para la Planilla**_ observamos un menú superior en el cual tenemos varias opciones, Al presionar **Nuevo** se generara el siguiente formulario.
 
 imagen 2...
+![Registro de tipo de reporte  frm nuevo](https://github.com/kplian/sis_planillas/blob/master/docs/Registro%20de%20tipo%20de%20Reporte%20Frm%20Nuevo.png)
 
 Donde se pueden visualizar los siguientes campos 
 
@@ -30,6 +32,7 @@ Definiendo los parámetros del listado registramos los siguientes campos
 Una vez definidos todos los parámetros procedemos a guardar el registro.Y ahora se debe determinar las columnas de la planilla y sus demás características, para eso en la parte inferior _**Reporte Columna**_ visualizamos un menú en el cual podemos presionar **Nuevo** para ir definiendo las columnas y veremos el siguiente formulario.
 
 imagen 3
+![reporte de columna frm nuevo](https://github.com/kplian/sis_planillas/blob/master/docs/FormTipocolumna.png)
 
 En el anterior formulario tenemos los siguiente campos:
 
