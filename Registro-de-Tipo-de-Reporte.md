@@ -43,7 +43,7 @@ Para dar inicio a esto se procede ingresando a Flujo de Trabajo -> **Tipo Proces
 
 ![flujo de trabajo tipo proceso](https://github.com/kplian/sis_planillas/blob/master/docs/Flujo%20de%20Trabajo%20Tipo%20Proceso.png)
 
-Una vez dentro se observa que esta divida en tres áreas, en la primera hay una caja de texto Procesos Macro en donde se desplegara una lista, en la misma debemos ubicar la planilla que creamos. Después al presionar sobre el registro de planilla el lado derecho va cambiando.
+Una vez dentro se observa que esta divida en tres áreas, en la primera hay una caja de texto **Procesos Macro** en donde se desplegara una lista, en la misma debemos ubicar la planilla que creamos. Después al presionar sobre el registro de planilla el lado derecho va cambiando.
 
 ![flujo de trabajo tipo de documento](https://github.com/kplian/sis_planillas/blob/master/docs/Flujo%20de%20Trabajo%20Pesta%C3%B1a%20Tipo%20Documento.png)  
 
