@@ -20,7 +20,7 @@ Para registrar una nueva planilla se debe presionar el boton nuevo en la parte s
 
 ![formulario registro](https://github.com/kplian/sis_planillas/blob/master/docs/formularioregistro.png)
 
-1. Elegir tipo de planilla que se va a generar. Aca se listan los tipos de planillas que se configuraron [aqui](https://github.com/kplian/sis_planillas/wiki/Registrar-un-nuevo-tipo-de-planilla)
+1. Elegir tipo de planilla que se va a generar. Aca se listan los tipos de planillas que se configuraron en [Tipo Planilla](https://github.com/kplian/sis_planillas/wiki/Registrar-un-nuevo-tipo-de-planilla)
 2. Elegir departamento de RRHH que se usara para generar la planilla(si es que hay mas de uno)
 3. Elegir la gestion de la planilla
 4. Elegir el periodo de la planilla (En caso de que corresponda ya que hay planillas solo anuales)
