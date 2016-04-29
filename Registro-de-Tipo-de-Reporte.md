@@ -49,7 +49,7 @@ Una vez dentro se observa que esta divida en tres áreas, en la primera hay una 
 
 Procedemos a ingresar a la pestaña **Tipo Documento** de la parte superior derecha, e ingresamos a **Nuevo** y se generara el siguiente formulario.
 
-![flujo de trabajo tipo de documento nuevo](https://github.com/kplian/sis_planillas/blob/master/docs/Flujo%20de%20Trabajo%20Pesta%C3%B1a%20Tipo%20Documento%20frm%20Nuevo.png)
+![Flujo de Trabajo Pestaña Tipo Documento frm Nuevo](https://github.com/kplian/sis_planillas/blob/master/docs/Flujo%20de%20Trabajo%20Pesta%C3%B1a%20Tipo%20Documento%20frm%20Nuevo2222.png)
 
 En este formulario se comienza a llenar con la siguiente información
 
@@ -71,7 +71,7 @@ En el siguiente formulario se completara los siguientes campos
 1. Se define la acción que se realizara en el momento puede ser crear, verificar, exigir, hacer exigible,exigir físico , verificar físico, firmar, eliminar firma, insertar, modificar o eliminar.
 2. Marca la planilla en la que se esta registrando el estado por momento.
 3. Se elige en que estado se solicitara el documento registrado en tipo de documento.
-4. 
+4. Se elije en búsqueda la opción superior.
 5. En caso de ser necesario se llama a alguna función.
 
 Presionamos **Guardar** para finalizar el registro, se tiene ya definido el momento y el tipo de documento que solicitara la planilla para generar el reporte.
