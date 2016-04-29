@@ -20,7 +20,7 @@ Para registrar una nueva planilla se debe presionar el boton nuevo en la parte s
 
 ![formulario registro](https://github.com/kplian/sis_planillas/blob/master/docs/formularioregistro.png)
 
-1. Elegir tipo de planilla que se va a generar
+1. Elegir tipo de planilla que se va a generar. Aca se listan los tipos de planillas que se configuraron [aqui](https://github.com/kplian/sis_planillas/wiki/Registrar-un-nuevo-tipo-de-planilla)
 2. Elegir departamento de RRHH que se usara para generar la planilla(si es que hay mas de uno)
 3. Elegir la gestion de la planilla
 4. Elegir el periodo de la planilla (En caso de que corresponda ya que hay planillas solo anuales)
@@ -57,9 +57,9 @@ Si presionamos dicho boton tendremos un detalle de horas trabajadas por empleado
 ![registro horas](https://github.com/kplian/sis_planillas/blob/master/docs/registro_horas.png)
 
 ### Calculo de Columnas
-Una vez concluidas las modificaciones de horas trabajadas es necesario presionar el boton siguiente para pasar al siguiente estado que es "calculo_horas".
+Una vez concluidas las modificaciones de horas trabajadas es necesario presionar el boton siguiente para pasar al siguiente estado que es "calculo_columnas". En este estado se calcularan todas las columnas configuradas([configuracion de columnas](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Columna)) empleado por empleado
 
-En este estado es posible ver los calculos realizados por el sistema para cada uno de los funcionarios, asi como tambien modificarlos. Presionamos el boton Columnas y tenemos las opciones:
+Es posible ver los calculos realizados por el sistema para cada uno de los funcionarios, asi como tambien modificarlos. Presionamos el boton Columnas y tenemos las opciones:
 
 ![calculo](https://github.com/kplian/sis_planillas/blob/master/docs/calculo_columnas.png)
 ### Detalle Columnas
@@ -86,7 +86,7 @@ En caso de que ya no se quiera realizar mas modificaciones podemos pasar al esta
 ![recalcular](https://github.com/kplian/sis_planillas/blob/master/docs/recalcular.png)
 
 ### Generacion Presupuestaria y de Obligaciones
-El siguiente paso para la planilla es generar las obligaciones y generar el detalle de ejecucion presupeustaria o de costos. Para esto nuevamente se presiona el boton siguiente y la planilla pasara al estado "obligaciones_validad" si no existe integracion con el sistema de contabilidad y "comprobante_generado" en caso de que existiera integracionc con el modulo contable.
+El siguiente paso para la planilla es generar las obligaciones y generar el detalle de ejecucion presupeustaria o de costos. Para esto nuevamente se presiona el boton siguiente y la planilla pasara al estado "obligaciones_validado" si no existe integracion con el sistema de contabilidad y "comprobante_generado" en caso de que existiera integracionc con el modulo contable.
 
 En este punto es posible ver el detalle de ejecucion presupuestaria y las obligaciones generadas de la planilla.
 
@@ -96,7 +96,7 @@ El consolidado de ejecucion presupuestaria muestra el total de ejecucion por pre
 
 ![consolidado](https://github.com/kplian/sis_planillas/blob/master/docs/consolidado.png)
 
-El detalle de obligaciones muestra los pagos que se deben realizar como consecuencia de la planilla generada ademas de la ejecucion correpondiente por cada obligacion.
+El detalle de obligaciones muestra los pagos que se deben realizar como consecuencia de la planilla generada ademas de la ejecucion correpondiente por cada obligacion. De acuerdo a lo configurado en [Registro Tipo Obligacion](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Obligacion)
 
 ![obligaciones](https://github.com/kplian/sis_planillas/blob/master/docs/obligaciones.png)
 
@@ -104,3 +104,17 @@ El detalle de obligaciones muestra los pagos que se deben realizar como consecue
 En el caso de que la planilla no este integrada con contabilidad se debe pasar la planilla nuevamente al siguiente estado, con lo cual llegariamos al estado "planilla_finalizada". Por otro lado si se tiene la integracion con contabilidad la planilla pasara automaticamente a estado "planilla_finalizada" cuando se validen los comprobantes contables correspondientes.
 
 ### Reportes de Planilla
+
+Todas las planillas tienen un conjunto de reportes asociados. Estos resportes son configurados por tipo de planilla. ([Configuracion tipo de reporte](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Reporte))
+
+Para poder acceder a estos reportes disponibles se debe ingresar a la opcion "Documentos" de la planilla.
+
+![acceso reportes](https://github.com/kplian/sis_planillas/blob/master/docs/ingresar_reportes.png)
+
+Una ves en esta pantalla el sistema mostrara el listado de reportes configurados para este tipo de planilla. Para acceder a cualquier reporte se debe ahcer click en el icono de impresora del reporte que se quiere abrir, tal como se ve en la imagen.
+
+![listado reportes](https://github.com/kplian/sis_planillas/blob/master/docs/listado_reportes.png)
+
+Algunas planillas tambien tienen algun reporte de tipo boleta de pago, el cual puede ser accedido desde el listado de funcionarios de la planilla.
+
+![reporte boleta](https://github.com/kplian/sis_planillas/blob/master/docs/boleta_reporte.png)
