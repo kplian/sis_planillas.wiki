@@ -30,10 +30,12 @@ Para registrar una nueva planilla se debe presionar el boton nuevo en la parte s
 
 Una vez registrada la informacion se presiona el boton guardar y automaticamente el sistema registrara todos los funcionario a los que les corresponda pago en la planilla generada.
 
+### Registro de Funcionarios
 En este punto es posible agregar nuevos funcionarios a la planilla en caso de que corresponda. Para esto se selecciona la planilla creada y en la parte inferior de la pantalla presionamos el boton nuevo.
 
 ![registro funcionarios](https://github.com/kplian/sis_planillas/blob/master/docs/registro_funcionario.png)
 
+### Registro de Horas
 Una vez se tengan todos los funcionarios incluidos en la planilla, vamos a pasar al siguiente estado que en el caso de las planillas de sueldos es "registros_horas" y en el resto de las planillas "calculo_columnas"
 
 ![planilla siguiente](https://github.com/kplian/sis_planillas/blob/master/docs/registro_siguiente.png)
@@ -54,6 +56,7 @@ Si presionamos dicho boton tendremos un detalle de horas trabajadas por empleado
 
 ![registro horas](https://github.com/kplian/sis_planillas/blob/master/docs/registro_horas.png)
 
+### Calculo de Columnas
 Una vez concluidas las modificaciones de horas trabajadas es necesario presionar el boton siguiente para pasar al siguiente estado que es "calculo_horas".
 
 En este estado es posible ver los calculos realizados por el sistema para cada uno de los funcionarios, asi como tambien modificarlos. Presionamos el boton Columnas y tenemos las opciones:
@@ -82,6 +85,7 @@ En caso de que ya no se quiera realizar mas modificaciones podemos pasar al esta
 
 ![recalcular](https://github.com/kplian/sis_planillas/blob/master/docs/recalcular.png)
 
+### Generacion Presupuestaria y de Obligaciones
 El siguiente paso para la planilla es generar las obligaciones y generar el detalle de ejecucion presupeustaria o de costos. Para esto nuevamente se presiona el boton siguiente y la planilla pasara al estado "obligaciones_validad" si no existe integracion con el sistema de contabilidad y "comprobante_generado" en caso de que existiera integracionc con el modulo contable.
 
 En este punto es posible ver el detalle de ejecucion presupuestaria y las obligaciones generadas de la planilla.
@@ -96,4 +100,7 @@ El detalle de obligaciones muestra los pagos que se deben realizar como consecue
 
 ![obligaciones](https://github.com/kplian/sis_planillas/blob/master/docs/obligaciones.png)
 
+### Finalizar planilla
 En el caso de que la planilla no este integrada con contabilidad se debe pasar la planilla nuevamente al siguiente estado, con lo cual llegariamos al estado "planilla_finalizada". Por otro lado si se tiene la integracion con contabilidad la planilla pasara automaticamente a estado "planilla_finalizada" cuando se validen los comprobantes contables correspondientes.
+
+### Reportes de Planilla
