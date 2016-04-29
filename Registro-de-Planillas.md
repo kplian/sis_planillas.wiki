@@ -88,3 +88,12 @@ En este punto es posible ver el detalle de ejecucion presupuestaria y las obliga
 
 ![presupeustos obli](https://github.com/kplian/sis_planillas/blob/master/docs/presupeustos_obligaciones.png)
 
+El consolidado de ejecucion presupuestaria muestra el total de ejecucion por presupeusto y por columna generada en la planilla
+
+![consolidado](https://github.com/kplian/sis_planillas/blob/master/docs/consolidado.png)
+
+El detalle de obligaciones muestra los pagos que se deben realizar como consecuencia de la planilla generada ademas de la ejecucion correpondiente por cada obligacion.
+
+![obligaciones](https://github.com/kplian/sis_planillas/blob/master/docs/obligaciones.png)
+
+En el caso de que la planilla no este integrada con contabilidad se debe pasar la planilla nuevamente al siguiente estado, con lo cual llegariamos al estado "planilla_finalizada". Por otro lado si se tiene la integracion con contabilidad la planilla pasara automaticamente a estado "planilla_finalizada" cuando se validen los comprobantes contables correspondientes.
