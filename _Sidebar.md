@@ -6,3 +6,4 @@
 > > > [Registrar Tipo de Reporte](https://github.com/kplian/sis_planillas/wiki/Registro-de-Tipo-de-Reporte)
 
 > [Registrar Parametro valor](https://github.com/kplian/sis_planillas/wiki/Parametro-Valor)
+> [Registro de Planillas](https://github.com/kplian/sis_planillas/wiki/Registro-de-Planillas)
